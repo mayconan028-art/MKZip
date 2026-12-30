@@ -1,4 +1,4 @@
-# Building Se7enZip 4.0
+# Building MKZip 2.0
 
 Everything builds as **one Xbox 360 project**: the app, zlib, the LZMA SDK and UnRAR. UnRAR is pulled in through a single "unity" file, so no per-file settings are needed.
 

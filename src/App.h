@@ -12,7 +12,7 @@
 #include "Log.h"
 
 #define APP_NAME    "MKZip"
-#define APP_VERSION "7.0"
+#define APP_VERSION "2.0"
 #define APP_AUTHOR  "Maycon Antonio"
 #define APP_INSTAGRAM "@mayc028"
 
